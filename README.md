@@ -1,19 +1,62 @@
-Mohammad Umar Bacha
+<h1 align="center">Mohammad Umar Bacha</h1>
+<p align="center"><strong>Operações de varejo · Processos · Sistemas de gestão</strong><br>Brasília, Brasil</p>
 
-Trabalho com operações de varejo e sistemas de gestão em Brasília. Organizo turnos, treino vendedores e acompanho o estoque. Uso o que vejo no balcão para definir como o sistema precisa funcionar e testar se ele atende à equipe.
+<p align="center">
+  <a href="https://www.linkedin.com/in/umarcode5/"><img alt="Conversar no LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="https://platahub.com/"><img alt="Conhecer o PlataHub" src="https://img.shields.io/badge/PlataHub-087866?style=for-the-badge"></a>
+  <a href="https://github.com/swnos7?tab=repositories"><img alt="Ver repositórios públicos" src="https://img.shields.io/badge/Reposit%C3%B3rios-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
-Kase Artist · ERP e ponto de venda
+Na Kase Artist, coordeno a equipe de um quiosque de acessórios e desenvolvo o sistema de gestão da loja. Boa parte das decisões sobre o sistema começa no balcão, enquanto acompanho uma venda ou confiro o estoque com a equipe.
 
-Quando uma venda paga de duas formas é cancelada, o que precisa mudar no caixa e no estoque? Essa é uma das situações que uso para testar o sistema em desenvolvimento. Confiro os valores de cada forma de pagamento e verifico se o produto voltou ao estoque.
+Desde 2020, também crio sites e produtos digitais para negócios no Brasil e no Reino Unido. Em Manchester, visitei um cliente para entender como a equipe trabalhava e definir as prioridades do projeto.
 
-Meu trabalho inclui ouvir a equipe, definir regras de negócio, planejar as telas e testar os fluxos. Uso o Codex como apoio na implementação. O código e os dados da operação são privados.
+## 🛒 Kase Artist · ERP e ponto de venda
 
-Projetos
+**O que acontece se a equipe cancelar uma venda paga em parte no Pix e em parte no cartão?**
 
-PlataHub reúne agenda, pagamentos, comunicação e envios para pequenos negócios. Integra Google Calendar, Mercado Pago, Gmail e WhatsApp.
+Esse é um dos cenários que uso para testar o sistema. Confiro o valor registrado em cada forma de pagamento, o movimento do caixa e a volta do produto ao estoque.
 
-B2Keeper World é um site comercial que desenvolvi para uma empresa de Manchester, no Reino Unido.
+<details>
+<summary><strong>🔎 Ver outras decisões que vieram da rotina da loja</strong></summary>
 
-Orbith é uma demonstração navegável de um sistema web.
+- **Atendimento** — Quem procura uma capa costuma saber o modelo do celular. Por isso, incluí a busca por compatibilidade com o aparelho.
+- **Inventário** — Uma peça sem contagem e uma peça com saldo zero exigem ações diferentes. O relatório distingue as duas situações para orientar a conferência e a reposição.
+- **Localização** — Além de mostrar quantas peças estão disponíveis, a consulta indica em qual armário ou gaveta procurar.
 
-LinkedIn · Português, inglês e urdu fluentes · Espanhol intermediário
+</details>
+
+<sub>Em desenvolvimento · Código e dados da loja privados</sub>
+
+## 🌐 Projetos online
+
+| Projeto | O que desenvolvi |
+| --- | --- |
+| [📅 **PlataHub** ↗](https://platahub.com/) | Plataforma para pequenos negócios gerenciarem agendamentos, pagamentos, mensagens e envios. |
+| [🧤 **B2Keeper World** ↗](https://www.b2keeperworld.com/) | Site comercial para uma marca de equipamentos para goleiros em Manchester. |
+| [🍽️ **Real Sabor HDR** ↗](https://www.realsaborhdr.com/) | Site de um restaurante português em Rochdale, com cardápio e informações para os clientes. |
+
+### Integrações do PlataHub
+
+![Google Calendar](https://img.shields.io/badge/Google_Calendar-253549?style=flat-square&logo=googlecalendar&logoColor=white)
+![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-253549?style=flat-square&logo=mercadopago&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-253549?style=flat-square&logo=gmail&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-253549?style=flat-square&logo=whatsapp&logoColor=white)
+
+---
+
+<details>
+<summary><strong>🌍 About me in English</strong></summary>
+
+I manage a retail team in Brasília, Brazil, and work on the store’s inventory and point-of-sale system. I turn day-to-day issues into requirements and test how the system handles real situations, from split payments to stock counts.
+
+Since 2020, I’ve also worked with businesses in Brazil and the UK. I’m interested in ERP implementation, business process analysis and operations roles.
+
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/umarcode5/)
+
+</details>
+
+**Idiomas** · Português, inglês e urdu fluentes · Espanhol intermediário
+
+
+
